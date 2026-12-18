@@ -1,6 +1,6 @@
 # Primer: A CS Curriculum for the GenAI Era
 
-**For**: faculty and staff considering this work, starting with DePaul University
+**For**: faculty and staff considering this work
 **Author**: David Cornelson
 **Status**: a working design, in open brainstorm since 2026-09-24. Nothing here is final. Everything here is argued.
 
@@ -61,7 +61,7 @@ Four named risks, in `docs/brainstorm/cs-curriculum-genai-era/risks.md`:
 
 Beyond the risks, the brainstorm itself is partway through. Problem, vision, core concepts, and structural patterns are done. User activities, competitive landscape, role assessments, a year-one and a year-four walkthrough, and MVP scope are not. The form of each cohort artifact (plans, decision records, runbooks) is not yet designed.
 
-## Why I am bringing this to DePaul
+## Why I am bringing this to faculty
 
 This is a design, not a program. It needs faculty who teach CS today to stress it: which parts an accredited program could actually adopt, which assumptions about students are wrong, where the professor's load is unrealistic, and what a first pilot slice would look like in a real course. I am offering to volunteer time toward that conversation, and this repository is the shared surface for it.
 
