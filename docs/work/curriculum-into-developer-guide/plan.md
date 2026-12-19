@@ -35,7 +35,7 @@ What changed as a result:
   - TE-1 and TE-2 are the walk method. TE-2 walks slice 3 through all nineteen candidates and leaves G-5 to G-8 open.
   - Q-7 (slice cadence) is open.
   - The scripted-obligations table names the override, the growth event and the proposed posture shift.
-  - The progress checklist still wants a year-one and a year-four walk.
+  - A year-one walk and a year-four walk are still listed as wanted on the progress checklist.
 - `docs/brainstorm/cs-curriculum-genai-era/README.md`: the roster (nineteen candidates in eighteen dives) and the dive template. It holds the cohort system's markdown, whose file forms are "not yet designed", and the decision log that any new college- record joins.
 - `docs/brainstorm/cs-curriculum-genai-era/risks.md`: all four risks are OPEN, and each bears on the guide.
   - R-1: the guide's solo stand-ins for the professor are untested.
@@ -106,7 +106,7 @@ Each decision is the owner's. The plan states a recommendation and an alternativ
 - **D3. "Event hub"** (settled at plan approval). The owner asked where the "event hub" is. The repository never says "event hub". It says "event streams" (a store kind: college-0005 and the persistence dive) and "events on the stream" (a transport: college-0005 and the integration dive).
   - Recommendation: the guide uses the repository's two terms. If the owner confirms "event hub" means the same thing, the guide mentions it once as another name the reader may meet.
   - Alternative: "event hub" as the guide's term throughout, with the repository's terms in the source notes.
-- **D4. What the guide carries in place of the professor's script** (ruled at the Phase 1 pilot review). The pilot is written to the recommendation, so that the owner rules on something concrete. Under college-0008 the stakeholder volunteers nothing, and the questions a student asks unprompted are what gets graded, so a lesson that lists its questions prompts them. TE-2's G-5 found that the professor's script must stay out of the students' view.
+- **D4. What the guide carries in place of the professor's script** (ruled at the Phase 1 pilot review). The pilot is written to the recommendation, so that the owner rules on something concrete. Under college-0008 the stakeholder volunteers nothing, and the questions a student asks unprompted are what gets graded, so a lesson that lists its questions prompts them. The professor's script must stay out of the students' view, as recorded in TE-2 under gap G-5.
   - Recommendation: each slice gets two files.
     - A stakeholder brief, which the reader hands to an AI chat to play the unforthcoming stakeholder, without reading it first. It holds the scenario paragraph, the answers the stakeholder gives only when asked, and what the stakeholder never volunteers.
     - A debrief, read after the acceptance demonstration. It lists the questions nobody prompted, so the reader can score "found n of N" (R-2's phrasing).
@@ -242,7 +242,7 @@ The agenda:
    - G-6 bears on the six unprompted questions, and on identity arriving in the same slice.
    - G-7 bears on who plays the receptionist and the clinician at the demonstration.
    - G-8 is Q-7.
-3. The day list, where the sources disagree. TE-2's row 8 has the write shape answer it at forty bookings a day, with a cache considered and rejected in a matrix. The persistence dive's "a purpose placed correctly" states the day list as a read model derived from the operational store. The owner rules which one slice 3 teaches.
+3. The day list, where the sources disagree. In TE-2's row 8 the day list is answered from the write shape at forty bookings a day, and a cache is considered and rejected in a matrix. In the persistence dive, under "a purpose placed correctly", the day list is a read model derived from the operational store. The owner rules which one slice 3 teaches.
 4. The identity source. Either the reader's own decision record, with a matrix, or fixed in the shop for early slices (G-6's proposal; the security dive).
 5. Which of slice 3's set gaps (TE-2 counts six) the stakeholder volunteers.
 
@@ -270,7 +270,7 @@ The agenda:
 1. The ordered sequence of later slices, with a scenario for each.
 2. Where each trigger and each scripted obligation lands, or a record that it is left out of the guide.
 3. How many later slices the guide carries.
-4. Whether this walk is the year-four walk the progress checklist still wants.
+4. Whether this walk is the year-four walk still listed as wanted on the progress checklist.
 
 ## Writing rules for every writing phase
 
